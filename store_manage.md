@@ -37,7 +37,7 @@ docker-machine (192.168.99.100).
 3. Run the following commands in the same directory as `docker-compose.yml`
     * `SECRET_KEY_BASE=pantsareok RAILS_ENV=production docker-compose run api rake db:create`
     * `SECRET_KEY_BASE=pantsareok RAILS_ENV=production docker-compose run api rake db:migrate`
-    * `AUTH0_CLIENT_ID=iFrHuClzX7aDnMd5FL2ea14zoHF3jLVo AUTH0_DOMAIN=kpcc.auth0.com AUTH0_CALLBACK_URL=http://localhost/ AUTH0_AUDIENCE=http://localhost:3000/api/v1 SECRET_KEY_BASE=pantsareok RAILS_ENV=production docker-compose up`
+    * `AUTH0_CLIENT_ID=somegibberish AUTH0_DOMAIN=yourauthaccount.auth0.com AUTH0_CALLBACK_URL=http://localhost/ AUTH0_AUDIENCE=http://localhost:3000/api/v1 SECRET_KEY_BASE=pantsareok RAILS_ENV=production docker-compose up`
 4. The last command above will launch a container for the api, a container for the default postgres database (as well
 as the required migrations), a container for background workers, a container for Redis, and the Resound: Store + Manage
 container, which is what is visible when visiting your docker host in the browser.
