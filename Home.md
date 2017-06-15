@@ -13,7 +13,7 @@ The app that lets users upload audio to be transcoded and saved on an S3-compati
 
 [repo](https://github.com/ProjectResound/store-upload)
 
-[README](store_manage)
+[README](store)
 
 ## Third party requirements
 * Docker
