@@ -1,4 +1,4 @@
-#Resound: Store + Manage
+# Resound: Store + Manage
 
 ## Requirements
 
@@ -6,12 +6,12 @@ Development requirements:
 
 * npm
 * [yarn](https://yarnpkg.com/en/docs/install)
-* [Auth0 account](/auth0)
+* [Auth0 account](auth0)
 
 Production requirements:
 
 * docker
-* [Auth0 account](/auth0)
+* [Auth0 account](auth0)
 
 
 ## Development

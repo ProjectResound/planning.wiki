@@ -12,7 +12,8 @@ A Rails 5 API that acts as a central hub for all backend activities.  All the ot
 The app that lets users upload audio to be transcoded and saved on an S3-compatible storage system.
 
 [repo](https://github.com/ProjectResound/store-upload)
+[REAMDE](store_manage.md)
 
 ## Third party requirements
 * Docker
-* Auth0
+* [Auth0](auth0.md)
