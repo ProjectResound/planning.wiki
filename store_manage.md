@@ -1,5 +1,3 @@
-# Resound: Store + Manage
-
 ## Requirements
 
 Development requirements:

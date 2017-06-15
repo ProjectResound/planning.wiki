@@ -1,5 +1,4 @@
-# Auth0
-An service that takes are of user authentication and client/api authentication across 
+Auth0 is a service that takes are of user authentication and client/api authentication across 
 all the Resound apps.
 
 ## Setup
