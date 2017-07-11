@@ -28,3 +28,8 @@ will be the value used in `AUTH0_CALLBACK_URL`
 1. Click on **SAVE CHANGES**
 
 The values noted above will be the values you use in your environment variables for Resound API and the client apps.
+
+## Email Setup
+
+You'll want your Resound app to send emails for account verification and password resets. You'll need to set
+up [email handling](https://auth0.com/docs/email) in Auth0.
