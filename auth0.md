@@ -27,6 +27,17 @@ will be the value used in `AUTH0_CALLBACK_URL`
 1. Select **RS256** in the JsonWebToken Signature Algorithm dropdown.
 1. Click on **SAVE CHANGES**
 
+## Custom Login Page
+If you want a login screen other than the default Auth0 one, follow these steps:
+
+1. Copy the code in `custom_login.html`
+1. Log onto auth0's management page and go to https://manage.auth0.com/#/login_page
+![Auth0 Custon Login](images/auth0_custom_login_settings.png "toggle custom login on")
+1. Toggle 'Customize Login Page' to ON
+1. Pull down `DEFAULT TEMPLATES` and select `Lock`
+1. Paste what you copied from `custom_login.html` into the code editor
+1. Scroll down and hit `SAVE`
+
 The values noted above will be the values you use in your environment variables for Resound API and the client apps.
 
 ## Email Setup
