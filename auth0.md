@@ -11,7 +11,7 @@ all the Resound apps.
     * **Name** can be anything you choose.
     * **Identifier** should be the URL of the Resound API endpoint. This will be the`AUTH0_AUDIENCE` value.
     * **Signing Algorithm** must be RS256
-![Auth0 Create Api Fields](images/auth0_create_api_fields.png "fill in the fields")   
+![Auth0 Create Api Fields](/images/auth0_create_api_fields.png "fill in the fields")   
 1. Click **CREATE** to finalize the Auth0 api. This will also create an Auth0 Client.
 1. Click on **Clients** and you'll notice a new client with (test) appended to its name. Click on that.
 In the screenshot, this is *Resound API*
