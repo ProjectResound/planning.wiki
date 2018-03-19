@@ -6,7 +6,7 @@ all the Resound apps.
 1. Create an [Auth0](https://auth0.com/) account if you don't have one already
 1. Log into your Auth0 dashboard and click on **APIs**
 1. Click on the **+ CREATE API** button
-[[/images/auth0_create_api.png]]
+![](https://raw.githubusercontent.com/wiki/ProjectResound/planning/images/auth0_create_api.png)
 1. Fill out the fields:
     * **Name** can be anything you choose.
     * **Identifier** should be the URL of the Resound API endpoint. This will be the`AUTH0_AUDIENCE` value.
