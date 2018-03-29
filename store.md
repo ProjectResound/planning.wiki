@@ -11,6 +11,8 @@ Production requirements:
 * docker
 * [Auth0 account](auth0)
 
+Infrastructure setup & Environment variables:
+* [sample Cloudformation setup](https://github.com/ProjectResound/dev-ops/blob/master/cloudformation/README.md)
 
 ## Development
 
