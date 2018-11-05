@@ -28,8 +28,12 @@ will be the value used in `AUTH0_CALLBACK_URL`
 1. Click on **SAVE CHANGES**
 
 ## Custom Login Page
-If you want a login screen other than the default Auth0 one, follow these steps:
+If you want a login screen other than the default Auth0 one, or want to run in a multi-tenant way, you can set it up one of two ways:
 
+### easy setup ###
+Use the [auth0-scripts repo](https://github.com/ProjectResound/auth0-scripts) to set the github webhook to automatically get relevant changes to Auth0 rules or login pages.
+
+### manual setup ###
 1. Copy the code in `custom_login.html`
 1. Log onto auth0's management page and go to https://manage.auth0.com/#/login_page
 [[/images/auth0_custom_login_settings.png]]
